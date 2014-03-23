@@ -2,11 +2,13 @@ BeyondAR repository contains a simple project to show a few things that BeyondAR
 
 The first thing that you need to know is that the example code uses a few [modules](modules), like [radar module](radar-module) or the [Google maps module](google-maps-module) and for the last one you will need to use the [google-play-services library](http://developer.android.com/google/play-services/setup.html).
 
-If you take a look at the libs folder you will see a few jar files:
+If you take a look at the ` libs ` folder you will see a few jar files:
 
 * ` android-support-v4.jar `: To support older devices (more information [here](http://developer.android.com/tools/support-library/index.html))
 * ` beyondar-v#.jar `: The main jar that contains all the needed information to use augmented reality.
 * ` beyondar-googlemap-module-v#.jar `: This is the Google maps module used in [this example](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithGoogleMapsActivity.java).
 * ` beyondar-radar-module-v#.jar `: This is the radara module used in [this example](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/SimpleCameraWithRadarActivity.java).
+
+The ` libs ` folder also contains a few ` .properties ` files, these are used to specify where are placed the jar files with the code (in the example project they are in the ` sources-ext ` folder.
 
 The example project uses the class ` CustomWorldHelper ` to create the a common ` World ` among all the examples.
