@@ -9,4 +9,4 @@ If you take a look at the libs folder you will see a few jar files:
 * ` beyondar-googlemap-module-v#.jar `: This is the Google maps module used in [this example](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithGoogleMapsActivity.java).
 * ` beyondar-radar-module-v#.jar `: This is the radara module used in [this example](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/SimpleCameraWithRadarActivity.java).
 
-The example project uses the class ` CustomWorldHelper ` to create the ` World `.
+The example project uses the class ` CustomWorldHelper ` to create the a common ` World ` among all the examples.
