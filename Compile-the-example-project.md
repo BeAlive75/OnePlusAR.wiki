@@ -1,6 +1,6 @@
 BeyondAR repository contains a simple project to show a few things that BeyondAR can do ([here](../tree/master/android/BeyondAR_Examples) the code).
 
-The first thing that you need to know is that the example code uses a few [modules](../modules), like [radar module](../radar-module) or the [Google maps module](../google-maps-module) and for the last one you will need to use the [google-play-services library](http://developer.android.com/google/play-services/setup.html).
+The first thing that you need to know is that the example code uses a few [modules](modules), like [radar module](radar-module) or the [Google maps module](google-maps-module) and for the last one you will need to use the [google-play-services library](http://developer.android.com/google/play-services/setup.html).
 
 If you take a look at the libs folder you will see a few jar files:
 
