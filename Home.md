@@ -8,5 +8,11 @@ In this wiki you will find documentation about how to use BeyondAR Framework.
     * [Create your own module](create-module)
     * [Google Maps Module.](google-maps-module)
     * [Radar Module.](radar-module)
+* Utilities
+    * Screen shoots
+    * Location utils
+    * Sensors
+    * Version
+    * Logs
 * Open source project
     * [Collaborate with BeyondAR Framework](collaborate-with-beyondar)
