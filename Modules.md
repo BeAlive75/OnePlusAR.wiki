@@ -1,6 +1,6 @@
 BeyondAR architecture allows you to create your own modules that can be attached to the framework to get a better access to the ` World ` object in order to perform other extra task like using [Google Maps](google-maps-module), or a [radar](radar-module) view.
 
-The first thing that we need to do is to understand what do we need to implement in order to create our module. All the needed interfaces are located in ` com.beyondar.android.module ` package ((here)[../tree/master/android/BeyondAR_Framework/src/com/beyondar/android/module] the source):
+The first thing that we need to do is to understand what do we need to implement in order to create our module. All the needed interfaces are located in ` com.beyondar.android.module ` package ( (here)[../tree/master/android/BeyondAR_Framework/src/com/beyondar/android/module] the source):
 
 * ` WorldModule `: This interface will allow your module to be notified when some events occur like when the position has changed, a new object has been added/removed, the ` World ` is cleaned, etc. ([here](../tree/master/android/BeyondAR_Framework/src/com/beyondar/android/module/WorldModule.java) you will find the code).
 * ` BeyondarObjectModule `: This interface allows your module to get notified when there are changes in a specific ` BeyondarObject ` ([here](../tree/master/android/BeyondAR_Framework/src/com/beyondar/android/module/BeyondarObjectModule.java) you will find the code).
