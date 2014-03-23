@@ -6,7 +6,7 @@ If you take a look at the libs folder you will see a few jar files:
 
 * ` android-support-v4.jar `: To support older devices (more information [here](http://developer.android.com/tools/support-library/index.html))
 * ` beyondar-v#.jar `: The main jar that contains all the needed information to use augmented reality.
-* ` beyondar-googlemap-module-v#.jar `: This is the Google maps module used in [this example](../../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithGoogleMapsActivity.java).
-* ` beyondar-radar-module-v#.jar `: This is the radara module used in [this example](../../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/SimpleCameraWithRadarActivity.java).
+* ` beyondar-googlemap-module-v#.jar `: This is the Google maps module used in [this example](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithGoogleMapsActivity.java).
+* ` beyondar-radar-module-v#.jar `: This is the radara module used in [this example](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/SimpleCameraWithRadarActivity.java).
 
 The example project uses the class ` CustomWorldHelper ` to create the ` World `.
