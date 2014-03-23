@@ -9,6 +9,14 @@ The first thing that we need to do is to understand what do we need to implement
 One of the main goals of `WorldModule ` is to add ` BeyondarObjectModule `/` GeoObjectModule ` to all the ` BeyondarObject `/` GeoObject ` in the ` World ` object. To do that make sure to add you own module when ` setup(World world) ` is called and when a new ` BeyondarObject ` is added:
 
 ```java
+public void setup(World world) {
+       // Lets store the world in our module in order to manage it
+	mWorld = world;
+        // First thing that we need to do if check if there is any object already placed in the world
+        // if so we add our own BeyondarObjectModule to it
+	addModuleToAllObjects();
+}
+
 @Override
 public void onBeyondarObjectAdded(BeyondarObject beyondarObject, BeyondarObjectList beyondarObjectList) {
      if (beyondarObject instanceof GeoObject) { // Check if it is a GeoObject
@@ -21,6 +29,8 @@ public void onBeyondarObjectAdded(BeyondarObject beyondarObject, BeyondarObjectL
     }
 }
 ```
+
+[Here](../tree/master/android/BeyondAR_Framework/src/com/beyondar/android/module/WorldModule.java) you will find all the method that you need to override.
 
 Once we have created the module we need to add it to the `World ` class, for that we just use the method ` myWorld.addModule(myModule) `.
 
