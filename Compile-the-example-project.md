@@ -9,6 +9,6 @@ If you take a look at the ` libs ` folder you will see a few jar files:
 * ` beyondar-googlemap-module-v#.jar `: This is the Google maps module used in [this example](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithGoogleMapsActivity.java).
 * ` beyondar-radar-module-v#.jar `: This is the radara module used in [this example](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/SimpleCameraWithRadarActivity.java).
 
-The ` libs ` folder also contains a few ` .properties ` files, these are used to specify where are placed the jar files with the code (in the example project they are in the ` sources-ext ` folder.
+The ` libs ` folder also contains a few ` .properties ` files, these are used to specify where are placed the jar files with the source code (in the example project they are in the ` sources-ext ` folder.
 
 The example project uses the class ` CustomWorldHelper ` to create the a common ` World ` among all the examples.
