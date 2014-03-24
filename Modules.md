@@ -30,7 +30,7 @@ public void onBeyondarObjectAdded(BeyondarObject beyondarObject, BeyondarObjectL
 }
 ```
 
-[Here](../tree/master/android/BeyondAR_Framework/src/com/beyondar/android/module/WorldModule.java) you will find all the method that you need to override.
+[Here](../tree/master/android/BeyondAR_Framework/src/com/beyondar/android/module/WorldModule.java) you will find all the methods that you need to override.
 
 Once we have created the module we need to add it to the `World ` class, for that we just use the method ` myWorld.addModule(myModule) `.
 
