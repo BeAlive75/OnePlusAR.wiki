@@ -110,7 +110,7 @@ public void onClickBeyondarObject(ArrayList<BeyondarObject> beyondarObjects) {
 We also can capture the touch events using the ` OnTouchBeyondarViewListener `:
 
 ```java
-...
+// ...
 @Override
 public void onTouchBeyondarView(MotionEvent event, BeyondarGLSurfaceView beyondarView) {
 
