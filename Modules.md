@@ -1,3 +1,4 @@
-BeyondAR offers a some functionalities which can not be enough for some purposes. Modules are designed to solve this issue without adding too much functionalities to the BeyondAR core.
+BeyondAR offers a some functionalities which can not be enough for some purposes. Modules are designed to solve this issue without adding too much functionalities to the BeyondAR core in order to keep it simple and efficient.
 
-IN PROGRESS
+You could use one of the existing modules ( [Google maps module](google-maps-module), [Radar module](radar-module) ) or you could [create](Create-your-own-module) one using the API.
+
