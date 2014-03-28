@@ -30,4 +30,5 @@ World myWorld = new World(context);
 myWorld.addModule(myModule);
 ```
 
+There are a few examples to use modules like the [Google maps module](google-maps-module) or the [radar-module](radar-module).
 
