@@ -22,7 +22,7 @@ public void onBeyondarObjectAdded(BeyondarObject beyondarObject, BeyondarObjectL
 }
 ```
 
-Once we have created the module we need to add it to the ` World ` class, for that we just use the method ` myWorld.addModule(myModule) `.
+When the module is ready we need to add it to the ` World ` class, for that we just use the method ` myWorld.addModule(myModule) `.
 
 ```java
 World myWorld = new World(context);
