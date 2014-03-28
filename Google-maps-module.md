@@ -52,4 +52,5 @@ public boolean onMarkerClick(Marker marker) {
 }
 ```
 
-You can find the complete source code of the example [here](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithGoogleMapsActivity.java).
+## Example code
+You can find the source code of a complete example [here](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithGoogleMapsActivity.java).
