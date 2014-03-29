@@ -31,10 +31,17 @@ void onCreate(Bundle savedInstanceState){
 }
 ``
 
-When the ` BeyondarLocationHelper ` is ready you can register your own ` BeyondarLocationListener `, add a ` World ` or a ` GeoObject ` to be notified when the location changes. Don't forget to remove the listeners when they are not longer needed.
+When the ` BeyondarLocationHelper ` is ready you can register your own ` LocationListener `, add a ` World ` or a ` GeoObject ` to be notified when the location changes. Don't forget to remove the listeners when they are not longer needed.
 
 ```java
-// with this method we have the object myWorld with the user location.  
+// With this method we request to have updated myWorld with the user location.
 BeyondarLocationHelper.addWorldLocationUpdate(myWorld);
+
+// Add a custom LocationListener that will be notified always with the best location available.
+BeyondarLocationHelper.addLocationListener(myLocationListener);
+
+// Specify a GeoObject to get updated with the user location.
+BeyondarLocationHelper.addGeoObjectLocationUpdate(myGeoObject);
 ```
 
+TODO: add link to java docs
