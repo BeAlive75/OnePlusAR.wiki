@@ -1,4 +1,4 @@
-BeyondAR framework offers a few tools to make easier the usage of the location tools provided by Android, this class is called ` BeyondarLocationManager ` and is placed in the ` com.beyondar.android.util.location ` package.
+BeyondAR framework offers a few tools to make easier the usage of the location tools provided by Android, these tools are located in the ` BeyondarLocationManager ` class, in the ` com.beyondar.android.util.location ` package.
 
 To use ` BeyondarLocationManager ` its needed to add ` ACCESS_FINE_LOCATION ` and ` ACCESS_COARSE_LOCATION ` permissions in the android manifest (before the ` <application> ` tag):
 
