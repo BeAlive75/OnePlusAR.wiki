@@ -9,7 +9,7 @@ In this wiki you will find documentation about how to use BeyondAR Framework.
     * [Google Maps Module.](google-maps-module)
     * [Radar Module.](radar-module)
 * Utilities
-    * [Take AR screenshots.](ar-screenshots)
+    * [Take AR screenshots.](take-ar-screenshots)
     * [Location utils.](location-utils)
     * Sensors
     * Version
