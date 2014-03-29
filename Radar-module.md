@@ -1,6 +1,8 @@
 If you want to add a radar view you could use the Radar module ([jar](android/libs/modules) & [src](android/BeyondAR_Framework/src-radar)).
 
-![radar](http://beyondar.com/pictures/radar.jpg)
+<p align="center">
+<img src="http://beyondar.github.io/beyondar/wiki/pictures/radar.jpg">
+</p>
 
 For that it is required to create the ` RadarView `, for instance with the layout file:
 
