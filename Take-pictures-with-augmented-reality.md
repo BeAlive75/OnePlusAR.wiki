@@ -1,6 +1,6 @@
 BeyondAR framework allows the user to take a picture with the augmented reality world that is been rendered on the screen. 
 
-![AR screenshot](http://beyondar.github.io/beyondar/wiki/pictures/ar-screenshot.png)
+->![AR screenshot](http://beyondar.github.io/beyondar/wiki/pictures/ar-screenshot.png)<-
 
 This process is very simple, you just need to call `mBeyondarFragment.takeScreenshot(myOnScreenshotListener)` and prepare the listener (OnScreenshotListener):
 
