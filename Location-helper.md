@@ -23,7 +23,7 @@ void onPause(){
 
 In order to allow ` BeyondarLocationHelper ` to manage the location sensors it is required to parse the location system service:
 
-``java
+```java
 void onCreate(Bundle savedInstanceState){
     // ...
     BeyondarLocationHelper.setLocationManager((LocationManager) this.getSystemService(Context.LOCATION_SERVICE));
