@@ -3,7 +3,7 @@ BeyondAR framework allows the user to take a picture with the augmented reality 
 <img src="http://beyondar.github.io/beyondar/wiki/pictures/ar-screenshot.png">
 </p>
 
-This process is very simple, you just need to call `mBeyondarFragment.takeScreenshot(myOnScreenshotListener)` and prepare the listener (OnScreenshotListener):
+This process is very simple, you just need to call `mBeyondarFragment.takeScreenshot(myOnScreenshotListener)` and prepare the listener (` OnScreenshotListener `):
 
 ```java
 @Override
