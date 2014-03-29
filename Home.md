@@ -11,8 +11,8 @@ In this wiki you will find documentation about how to use BeyondAR Framework.
 * Utilities
     * [Take pictures with augmented reality.](take-pictures-with-augmented-reality)
     * [Location helper.](location-helper)
-    * Sensors
-    * Version
-    * Logs
+    * [Sensors.](Sensors)
+    * [Version.](Version)
+    * [Logs.](Logs)
 * Open source project
     * [Collaborate with BeyondAR Framework](collaborate-with-beyondar)
