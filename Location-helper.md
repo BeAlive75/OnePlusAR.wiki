@@ -7,14 +7,9 @@ To use ` BeyondarLocationHelper ` its needed to add ` ACCESS_FINE_LOCATION ` and
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 ```
 
-Remember that the usage of the GPS consumes a lot of battery, so it is important to disable it when when is not needed, for that purpose ` BeyondarLocationHelper.enable() ` and ` BeyondarLocationHelper.disable(); ` are defined. For instance it is a good practice to disable the GPS sensors when the activity is not longer needed:
+Remember that the usage of the location sensors consume a lot of battery, so it is important to disable it when when is not needed, for that purpose ` BeyondarLocationHelper.enable() ` and ` BeyondarLocationHelper.disable(); ` are defined. For instance it is a good practice to disable the GPS sensors when the activity is not longer needed:
 
 ```java
-void onCreate(Bundle savedInstanceState){
-    BeyondarLocationHelper.setLocationManager((LocationManager) this.getSystemService(Context.LOCATION_SERVICE));
-    // ...
-}
-
 void onResume(){
     // Enable GPS
     BeyondarLocationHelper.enable();
@@ -26,4 +21,20 @@ void onPause(){
 }
 ```
 
-` BeyondarLocationHelper ` offers a few methods to allow 
+In order to allow ` BeyondarLocationHelper ` to manage the location sensors it is required to parse the location system service:
+
+``java
+void onCreate(Bundle savedInstanceState){
+    // ...
+    BeyondarLocationHelper.setLocationManager((LocationManager) this.getSystemService(Context.LOCATION_SERVICE));
+    // ...
+}
+``
+
+When the ` BeyondarLocationHelper ` is ready you can register your own ` BeyondarLocationListener `, add a ` World ` or a ` GeoObject ` to be notified when the location changes. Don't forget to remove the listeners when they are not longer needed.
+
+```java
+// with this method we have the object myWorld with the user location.  
+BeyondarLocationHelper.addWorldLocationUpdate(myWorld);
+```
+
