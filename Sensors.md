@@ -15,11 +15,30 @@ BeyondarSensorManager.registerSensorListener(mySensorListener);
 BeyondarSensorManager.unregisterSensorListener(mySensorListener);
 ```
 
-Then when the sensor data is updated the listener will be called:
+Then when the sensor data is changes the ` onSensorChanged ` will be called. Use the ` SensorEvent ` object to check which kind of sensor is generating the data:
 
 ```java
 @Override
 public void onSensorChanged(float[] filteredValues, SensorEvent event) {
-    //  Lets do something with the sensor's data
+    switch (event.sensor.getType()) {
+	case Sensor.TYPE_ACCELEROMETER:
+		mLastAccelerometer = filteredValues;
+		break;
+	case Sensor.TYPE_MAGNETIC_FIELD:
+		mLastMagnetometer = filteredValues;
+		break;
+	}
+	if (mLastAccelerometer == null || mLastMagnetometer == null)
+		return;
+
+	boolean success = SensorManager.getRotationMatrix(mR, null, mLastAccelerometer, mLastMagnetometer);
+	SensorManager.getOrientation(mR, mOrientation);
+	if (success)
+		rotateView((float) Math.toDegrees(mOrientation[0]));
 }
 ```
+
+## Example code
+You can find the source code of a complete example [here](../tree/master/android/modules/src/com/beyondar/android/module/radar/RadarWorldModule.java).
+
+TODO: Add links to the javadoc
