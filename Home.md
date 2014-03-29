@@ -10,7 +10,7 @@ In this wiki you will find documentation about how to use BeyondAR Framework.
     * [Radar Module.](radar-module)
 * Utilities
     * [Take pictures with augmented reality.](take-pictures-with-augmented-reality)
-    * [Location helper.](location-helper)
+    * [Location manager.](location-manager)
     * [Sensors.](Sensors)
     * [Version.](Version)
     * [Logs.](Logs)
