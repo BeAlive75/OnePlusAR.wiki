@@ -10,14 +10,20 @@ To use ` BeyondarLocationHelper ` its needed to add ` ACCESS_FINE_LOCATION ` and
 Remember that the usage of the GPS consumes a lot of battery, so it is important to disable it when when is not needed, for that purpose ` BeyondarLocationHelper.enable() ` and ` BeyondarLocationHelper.disable(); ` are defined. For instance it is a good practice to disable the GPS sensors when the activity is not longer needed:
 
 ```java
-onResume(){
+void onCreate(Bundle savedInstanceState){
+    BeyondarLocationHelper.setLocationManager((LocationManager) this.getSystemService(Context.LOCATION_SERVICE));
+    // ...
+}
+
+void onResume(){
     // Enable GPS
     BeyondarLocationHelper.enable();
 }
  
-onPause(){
+void onPause(){
     // Disable GPS
     BeyondarLocationHelper.disable();
 }
 ```
 
+` BeyondarLocationHelper ` offers a few methods to allow 
