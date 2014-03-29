@@ -29,7 +29,7 @@ void onCreate(Bundle savedInstanceState){
     BeyondarLocationHelper.setLocationManager((LocationManager) this.getSystemService(Context.LOCATION_SERVICE));
     // ...
 }
-``
+```
 
 When the ` BeyondarLocationHelper ` is ready you can register your own ` LocationListener `, add a ` World ` or a ` GeoObject ` to be notified when the location changes. Don't forget to remove the listeners when they are not longer needed.
 
