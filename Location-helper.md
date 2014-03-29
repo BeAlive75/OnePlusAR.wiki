@@ -44,4 +44,4 @@ BeyondarLocationHelper.addLocationListener(myLocationListener);
 BeyondarLocationHelper.addGeoObjectLocationUpdate(myGeoObject);
 ```
 
-TODO: add link to java docs
+TODO: add link to java docs and create example code
