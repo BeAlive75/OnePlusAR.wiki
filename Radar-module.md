@@ -28,7 +28,7 @@ public void onCreate(Bundle savedInstanceState) {
     ...
     radarView = (RadarView) findViewById(R.id.radarView);
     // Create the Radar module
-    mRadarModule = new RadarWorldModule();
+    mRadarModule = new RadarWorldModule(contex);
     // set the radar view in to our radar module
     mRadarModule.setRadarView(mRadarView);
     // Set how far (in meters) we want to display in the view
