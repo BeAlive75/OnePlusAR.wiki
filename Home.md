@@ -9,8 +9,8 @@ In this wiki you will find documentation about how to use BeyondAR Framework.
 * Plugins
     * [Plugins.](plugins)
     * [Create your own plugin.](create-your-own-plugin)
-    * [Google Maps Module.](google-maps-module)
-    * [Radar Module.](radar-module)
+    * [Google Maps plugin.](google-maps-plugin)
+    * [Radar plugin.](radar-plugin)
 * Utilities
     * [Take pictures with augmented reality.](take-pictures-with-augmented-reality)
     * [Location manager.](location-manager)
