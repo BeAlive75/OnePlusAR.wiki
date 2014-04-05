@@ -10,11 +10,13 @@ To use ` BeyondarLocationManager ` its needed to add ` ACCESS_FINE_LOCATION ` an
 Remember that the usage of the location sensors consume a lot of battery, so it is important to disable it when when is not needed, for that purpose ` BeyondarLocationManager.enable() ` and ` BeyondarLocationManager.disable(); ` are defined. For instance it is a good practice to disable the GPS sensors when the activity is not longer needed:
 
 ```java
+@Override
 void onResume(){
     // Enable GPS
     BeyondarLocationManager.enable();
 }
- 
+
+@Override 
 void onPause(){
     // Disable GPS
     BeyondarLocationManager.disable();
