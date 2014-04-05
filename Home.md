@@ -8,7 +8,7 @@ In this wiki you will find documentation about how to use BeyondAR Framework.
     * [Compile the Example project.](compile-the-example-project)
 * Plugins
     * [Plugins.](plugins)
-    * [Create your own module.](create-your-own-plugin)
+    * [Create your own plugin.](create-your-own-plugin)
     * [Google Maps Module.](google-maps-module)
     * [Radar Module.](radar-module)
 * Utilities
