@@ -16,4 +16,4 @@ In this wiki you will find documentation about how to use BeyondAR Framework.
     * [Version.](Version)
     * [Logs.](Logs)
 * Open source project
-    * [Collaborate with BeyondAR Framework](collaborate-with-beyondar)
+    * [Collaborate with BeyondAR Framework](../blob/master/CONTRIBUTING.md)
