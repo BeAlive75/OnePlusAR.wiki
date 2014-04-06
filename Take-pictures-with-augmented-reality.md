@@ -24,5 +24,3 @@ public void onScreenshot(Bitmap screenshot) {
 ```
 ## Example code
 You can find the source code of a complete example [here](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithScreenShotActivity.java).
-
-TODO: add javadocs to BeyondarFragment
