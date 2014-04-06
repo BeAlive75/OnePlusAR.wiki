@@ -39,4 +39,4 @@ public void onSensorChanged(float[] filteredValues, SensorEvent event) {
 ```
 
 ## Example code
-You can find the source code of a complete example [here](../tree/master/android/plugins/src-radar/com/beyondar/android/plugin/radar/RadarWorldPlugin.java).
+You can find the source code of a complete example [here](../tree/master/android/BeyondAR_Framework/src-radar/com/beyondar/android/plugin/radar/RadarWorldPlugin.java).
