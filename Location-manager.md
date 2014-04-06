@@ -45,5 +45,3 @@ BeyondarLocationManager.addLocationListener(myLocationListener);
 // Specify a GeoObject to get updated with the user location.
 BeyondarLocationManager.addGeoObjectLocationUpdate(myGeoObject);
 ```
-
-TODO: add link to java docs and create example code
