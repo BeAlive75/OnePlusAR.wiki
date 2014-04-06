@@ -1,6 +1,3 @@
-# IMPORTANT! THE WIKI IS BEING UPDATED
-
-
 In this wiki you will find documentation about how to use BeyondAR Framework.
 
 * First steps:
