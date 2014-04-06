@@ -1,4 +1,4 @@
-Google maps plugin provides some utilities to plot a ` World ` object in to a the google maps view. To do that  first we need to import the jar file in to our libs folder (([jar](../tree/master/android/libs/plugins) & [src](../tree/master/android/BeyondAR_Framework/src-googlemaps/com/beyondar/android/plugin/googlemap)).
+Google maps plugin provides some utilities to plot a ` World ` object in to a the google maps view. To do that  first we need to import the jar file in to our libs folder ([jar](../tree/master/android/libs/plugins) & [src](../tree/master/android/BeyondAR_Framework/src-googlemaps/com/beyondar/android/plugin/googlemap)).
 
 <p align="center">
 <img src="http://beyondar.github.io/beyondar/images/wiki/google_maps_plugin.png">
