@@ -32,4 +32,4 @@ myWorld.addPlugin(myPlugin);
 
 ## Examples
 
-There are a few examples to use plugins like the [Google maps plugin](google-maps-plugin) or the [radar-plugin](radar-plugin).
+There are a few examples to use plugins like the [Google Maps Plugin](google-maps-plugin) or the [Radar Plugin](radar-plugin).
