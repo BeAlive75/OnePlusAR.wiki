@@ -1,4 +1,4 @@
-If you want to add a radar view you could use the Radar plugin ([jar](android/libs/plugins) & [src](android/BeyondAR_Framework/src-radar)).
+If you want to add a radar view you could use the Radar plugin ([jar](../tree/android/libs/plugins) & [src](../tree/android/BeyondAR_Framework/src-radar)).
 
 <p align="center">
 <img src="http://beyondar.github.io/beyondar/images/wiki/radar.jpg">
