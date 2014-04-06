@@ -3,7 +3,7 @@ BeyondAR uses the following sensors to provide the AR experience:
 * Accelerometer
 * Magnetic field
 
-The values provided by this sensors is filtered in order to get a better user experience. If you need to access this data you could use the [BeyondarSensorManager](file:///Users/jpuig/Development/android/git/beyondar-git-page/doxygen/d7/d45/classcom_1_1beyondar_1_1android_1_1sensor_1_1_beyondar_sensor_manager.html).
+The values provided by this sensors is filtered in order to get a better user experience. If you need to access this data you could use the [` BeyondarSensorManager `](http://beyondar.github.io/beyondar/doxygen/d7/d45/classcom_1_1beyondar_1_1android_1_1sensor_1_1_beyondar_sensor_manager.html).
 
 To get notified when the sensors are updated just register your ` BeyondarSensorListener ` implementation:
 
