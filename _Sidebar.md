@@ -1,1 +1,1 @@
-<a href="http://beyondar.github.io/beyondar/"><img src="http://beyondar.github.io/beyondar/images/wiki/api_icon.png" height="32" width="32"> Documentation.</a>
+<a href="http://beyondar.github.io/beyondar/"><img src="http://beyondar.github.io/beyondar/images/wiki/api_icon.png" height="32" width="32"> API Documentation.</a>
