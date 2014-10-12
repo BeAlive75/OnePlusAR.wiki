@@ -28,11 +28,11 @@ public void onCreate(Bundle savedInstanceState) {
     ...
     radarView = (RadarView) findViewById(R.id.radarView);
     // Create the Radar plugin
-    mRadarPlugine = new RadarWorldPlugine(contex);
+    mRadarPlugin = new RadarWorldPlugine(contex);
     // set the radar view in to our radar plugin
-    mRadarPlugine.setRadarView(mRadarView);
+    mRadarPlugin.setRadarView(mRadarView);
     // Set how far (in meters) we want to display in the view
-    mRadarPlugine.setMaxDistance(100);
+    mRadarPlugin.setMaxDistance(100);
     // and finally let's add the plugin
     mWorld.addPlugine(mRadarPlugine);
     ...
