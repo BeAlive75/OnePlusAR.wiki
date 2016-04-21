@@ -1,7 +1,7 @@
-If you want to add a radar view you could use the Radar plugin ([jar](../tree/master/android/libs/plugins) & [src](../tree/master/android/BeyondAR_Framework/src-radar)).
+If you want to add a radar view you could use the Radar plugin ([jar](../tree/master/android/libs/plugins) & [src](../tree/master/android/OnePlusAR_Framework/src-radar)).
 
 <p align="center">
-<img src="http://beyondar.github.io/beyondar/images/wiki/radar.jpg">
+<img src="http://bealive75.github.io/oneplusar/images/wiki/radar.jpg">
 </p>
 
 For that it is required to create the ` RadarView `, for instance with the layout file:
@@ -13,7 +13,7 @@ For that it is required to create the ` RadarView `, for instance with the layou
     android:layout_gravity="right|top"
     android:background="@drawable/radar_bg_small" >
 
-    <com.beyondar.android.plugin.radar.RadarView
+    <com.oneplusar.android.plugin.radar.RadarView
         android:id="@+id/radarView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -40,4 +40,4 @@ public void onCreate(Bundle savedInstanceState) {
 ```
 
 ## Example code
-You can find the source code of a complete example [here](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/SimpleCameraWithRadarActivity.java).
+You can find the source code of a complete example [here](../tree/master/android/OnePlusAR_Examples/src/com/oneplusar/example/SimpleCameraWithRadarActivity.java).
