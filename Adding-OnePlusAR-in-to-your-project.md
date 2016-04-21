@@ -1,21 +1,21 @@
-Just download the latest version of the framework [here](../tree/master/android/libs) and add the needed jar files in to you libs folder (beyondar-v#.jar).
+Just download the latest version of the framework [here](../tree/master/android/libs) and add the needed jar files in to you libs folder (oneplusar-v#.jar).
 
 Then we need to setup our manifest adding the following lines before the ` <application> ` tag:
 
 ```xml
-<!-- Minimum permissions for Beyondar -->
+<!-- Minimum permissions for OnePlusAR -->
 <uses-permission android:name="android.permission.CAMERA" />
     
-<!-- For Beyondar this is not mandatory unless you want to load something from Internet (for instance images) -->
+<!-- For OnePlusAR this is not mandatory unless you want to load something from Internet (for instance images) -->
 <uses-permission android:name="android.permission.INTERNET" />
 
-<!--  BeyondAR needs the following features-->
+<!--  OnePlusAR needs the following features-->
 <uses-feature android:name="android.hardware.camera" />
 <uses-feature android:name="android.hardware.sensor.accelerometer" />
 <uses-feature android:name="android.hardware.sensor.compass" />
 ```
 
-Once the Android Manifest is ready we can create the UI using an Android Layout XML or using Java code. For both of them we can use the ` BeyondarFragmentSupport ` or the ` BeyondarFragment `. The following code shows how to use a XML layout:
+Once the Android Manifest is ready we can create the UI using an Android Layout XML or using Java code. For both of them we can use the `OnePlusARFragmentSupport ` or the ` OnePlusARFragment `. The following code shows how to use a XML layout:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -24,8 +24,8 @@ Once the Android Manifest is ready we can create the UI using an Android Layout 
     android:layout_height="match_parent" >
 
     <fragment
-        android:id="@+id/beyondarFragment"
-        android:name="com.beyondar.android.fragment.BeyondarFragmentSupport"
+        android:id="@+id/oneplusarFragment"
+        android:name="com.oneplusar.android.fragment.OnePlusARFragmentSupport"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
 
@@ -35,14 +35,14 @@ Once the Android Manifest is ready we can create the UI using an Android Layout 
 Once we have the layout ready it is time to load it in our ` Activity `.
 
 ```java
-private BeyondarFragmentSupport mBeyondarFragment;
+private OnePlusARFragmentSupport mOnePlusARFragment;
 // ...
 @Override
 public void onCreate(Bundle savedInstanceState) {
      super.onCreate(savedInstanceState);
      setContentView(R.layout.main);
      setContentView(R.layout.simple_camera);
-     mBeyondarFragment = (BeyondarFragmentSupport) getSupportFragmentManager().findFragmentById(R.id.beyondarFragment);
+     mOnePlusARFragment = (OnePlusARFragmentSupport) getSupportFragmentManager().findFragmentById(R.id.oneplusarFragment);
      // ...
 }
 ```
@@ -54,7 +54,7 @@ World world = new World(context);
 
 // The user can set the default bitmap. This is useful if you are
 // loading images form Internet and the connection get lost
-world.setDefaultBitmap(R.drawable.beyondar_default_unknow_icon);
+world.setDefaultBitmap(R.drawable.oneplusar_default_unknow_icon);
 
 // User position (you can change it using the GPS listeners form Android
 // API)
@@ -85,43 +85,43 @@ go4.setImageUri("assets://creature_7.png");
 go4.setName("Image from assets");
 
 // We add this GeoObjects to the world
-world.addBeyondarObject(go1);
-world.addBeyondarObject(go2);
-world.addBeyondarObject(go3);
-world.addBeyondarObject(go4);
+world.addOnePlusARObject(go1);
+world.addOnePlusARObject(go2);
+world.addOnePlusARObject(go3);
+world.addOnePlusARObject(go4);
 
 // Finally we add the Wold data in to the fragment
-mBeyondarFragment.setWorld(mWorld);
+mOnePlusARFragment.setWorld(mWorld);
 ```
 
-Now we have the app ready to show the GeoObjects. But we also want to capture events, for instance, when the user clicks on a GeoObject. For that we need to implement ` OnClikBeyondarObjectListener `
+Now we have the app ready to show the GeoObjects. But we also want to capture events, for instance, when the user clicks on a GeoObject. For that we need to implement ` OnClikOnePlusARObjectListener `
 
 ```java
 // ...
-mBeyondarFragment.setOnClickBeyondarObjectListener(this);
+mOnePlusARFragment.setOnClickOnePlusARObjectListener(this);
 // ...
 @Override
-public void onClickBeyondarObject(ArrayList<BeyondarObject> beyondarObjects) {
-		// The first element in the array belongs to the closest BeyondarObject
-		Toast.makeText(this, "Clicked on: " + beyondarObjects.get(0).getName(), Toast.LENGTH_LONG).show();
+public void onClickOnePlusARObject(ArrayList<OnePlusARObject> oneplusarObjects) {
+		// The first element in the array belongs to the closest OnePlusARObject
+		Toast.makeText(this, "Clicked on: " + oneplusarObjects.get(0).getName(), Toast.LENGTH_LONG).show();
 	}
 ```
 
-We also can capture the touch events using the ` OnTouchBeyondarViewListener `:
+We also can capture the touch events using the ` OnTouchOnePlusARViewListener `:
 
 ```java
 // ...
 @Override
-public void onTouchBeyondarView(MotionEvent event, BeyondarGLSurfaceView beyondarView) {
+public void onTouchOnePlusARView(MotionEvent event, OnePlusARGLSurfaceView OnePlusARView) {
 
 	float x = event.getX();
 	float y = event.getY();
 
-	ArrayList<BeyondarObject> geoObjects = new ArrayList<BeyondarObject>();
+	ArrayList<OnePlusARObject> geoObjects = new ArrayList<OnePlusARObject>();
 	
 	// This method call is better to don't do it in the UI thread!
 	// This method is also available in the BeyondarFragment
-	getBeyondarObjectsOnScreenCoordinates(x, y, geoObjects);
+	getOnePlusARObjectsOnScreenCoordinates(x, y, geoObjects);
 
 	String textEvent = "";
 	switch (event.getAction()) {
@@ -138,9 +138,9 @@ public void onTouchBeyondarView(MotionEvent event, BeyondarGLSurfaceView beyonda
 		break;
 	}
 
-	Iterator<BeyondarObject> iterator = geoObjects.iterator();
+	Iterator<OnePlusARObject> iterator = geoObjects.iterator();
 	while (iterator.hasNext()) {
-		BeyondarObject geoObject = iterator.next();
+		OnePlusARObject geoObject = iterator.next();
 		// ...
 		// Do something
 		// ...
