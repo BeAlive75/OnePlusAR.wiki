@@ -1,7 +1,7 @@
 If you want to add a radar view you could use the Radar plugin ([jar](../tree/master/android/libs/plugins) & [src](../tree/master/android/OnePlusAR_Framework/src-radar)).
 
 <p align="center">
-<img src="http://bealive75.github.io/oneplusar/images/wiki/radar.jpg">
+<img src="http://beyondar.github.io/beyondar/images/wiki/radar.jpg">
 </p>
 
 For that it is required to create the ` RadarView `, for instance with the layout file:
