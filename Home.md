@@ -1,4 +1,4 @@
-In this wiki you will find documentation about how to use BeyondAR Framework.
+In this wiki you will find documentation about how to use OnePlusAR Framework.
 
 * First steps:
     * [Create your first app with augmented reality.](adding-BeyondAR-in-to-your-project)
@@ -16,4 +16,4 @@ In this wiki you will find documentation about how to use BeyondAR Framework.
     * [Version.](Version)
     * [Logs.](Logs)
 * Open source project
-    * [Collaborate with BeyondAR Framework](../blob/master/CONTRIBUTING.md)
+    * [Collaborate with OnePlusAR Framework](../blob/master/CONTRIBUTING.md)
