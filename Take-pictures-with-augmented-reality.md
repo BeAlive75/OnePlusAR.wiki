@@ -1,16 +1,16 @@
-BeyondAR framework allows the user to take a picture with the augmented reality world that is been rendered on the screen. 
+OnePlusAR framework allows the user to take a picture with the augmented reality world that is been rendered on the screen. 
 <p align="center">
 <img src="http://beyondar.github.io/beyondar/images/wiki/ar-screenshot.png">
 </p>
 
-This process is very simple, you just need to call `mBeyondarFragment.takeScreenshot(myOnScreenshotListener)` and prepare the listener (` OnScreenshotListener `):
+This process is very simple, you just need to call `mOnePlusARFragment.takeScreenshot(myOnScreenshotListener)` and prepare the listener (` OnScreenshotListener `):
 
 ```java
 @Override
 public void onClick(View v) {
     if (v == mTakeScreenShot) {
         // In this case the Activity implements OnScreenshotListener
-        myBeyondarFragment.takeScreenshot(this);
+        myOnePlusARFragment.takeScreenshot(this);
     }
 }
 
@@ -23,4 +23,4 @@ public void onScreenshot(Bitmap screenshot) {
 }
 ```
 ## Example code
-You can find the source code of a complete example [here](../tree/master/android/BeyondAR_Examples/src/com/beyondar/example/CameraWithScreenShotActivity.java).
+You can find the source code of a complete example [here](../tree/master/android/OnePlusAR_Examples/src/com/oneplusar/example/CameraWithScreenShotActivity.java).
